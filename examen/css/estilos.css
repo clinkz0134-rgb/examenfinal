@@ -1,0 +1,69 @@
+body{
+    text-align: center;
+    gap: 5px;
+}
+.padre {
+    height: 800px;
+    background-color: cornflowerblue;
+    
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 1fr 100px; 
+    display: grid;
+    grid-template-areas:
+        "titulo titulo titulo"
+        "caja1  letra  caja3"
+        "footer footer footer";
+}
+.titulo{
+    grid-area: titulo;
+}
+.footer{
+    grid-area: footer;
+}
+.caja1{
+    grid-area: caja1;
+    background-color: green;
+    grid-gap: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+
+.caja2 {
+    grid-area: letra;
+    background-color: #ffffff; 
+    display: flex;             
+    justify-content: center;   
+    align-items: center;       
+}
+
+.letra {
+    display: grid;
+    grid-template-columns: repeat(5, 40px);
+    grid-template-rows: repeat(5, 40px);
+    gap: 1px;
+    background-color: #e0e0e0;
+    border: 1px solid #e0e0e0;
+    width: fit-content;
+}
+
+
+.celda {
+    background-color: #ffffff;
+}
+
+
+.celda.p {
+    background-color: brown;
+}
+
+
+
+.caja3 {
+    grid-area: caja3;
+    display: grid;
+    width: 300px;
+    
+}
+
